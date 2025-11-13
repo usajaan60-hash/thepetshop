@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Pawfect Pets NYC — Your trusted pet shop in New York offering grooming, pet supplies, and more." />
+<title>Pawfect Pets NYC | Pet Shop in New York</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+line-height: 1.6;
+color: #333;
+background-color: #fff;
+}
+
+header {
+background: #f8fafc;
+padding: 20px 5%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+
+header h1 {
+color: #ff6b35;
+font-size: 1.5rem;
+}
+
+nav a {
+text-decoration: none;
+color: #333;
+margin: 0 15px;
+font-weight: 500;
+}
+
+nav a:hover {
+color: #ff6b35;
+}
+
+/* Hero Section */
+.hero {
+background: url('https://images.unsplash.com/photo-1612831662375-295c1003d1d4?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+color: white;
+text-align: center;
+padding: 120px 20px;
+}
+
+.hero h2 {
+font-size: 2.5rem;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 1.1rem;
+margin-bottom: 25px;
+}
+
+.btn {
+background: #ff6b35;
+color: #fff;
+padding: 12px 25px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+font-size: 1rem;
+transition: background 0.3s;
+}
+
+.btn:hover {
+background: #e55d2e;
+}
+
+/* Section Styles */
+section {
+padding: 70px 10%;
+text-align: center;
+}
+
+section h2 {
+color: #ff6b35;
+margin-bottom: 30px;
+font-size: 2rem;
+}
+
+.services, .products, .testimonials {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 25px;
+}
+
+.card {
+background: #fff;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+transition: transform 0.3s;
+}
+
+.card:hover {
+transform: translateY(-5px);
+}
+
+.card img {
+width: 100%;
+border-radius: 10px;
+margin-bottom: 15px;
+}
+
+.card h3 {
+color: #333;
+margin-bottom: 10px;
+}
+
+.card p {
+font-size: 0.95rem;
+color: #555;
+}
+
+/* Testimonials */
+.testimonial {
+background: #f8fafc;
+border-left: 5px solid #ff6b35;
+padding: 20px;
+border-radius: 10px;
+}
+
+.testimonial p {
+font-style: italic;
+}
+
+.testimonial h4 {
+margin-top: 10px;
+color: #444;
+}
+
+/* Contact Form */
+form {
+max-width: 600px;
+margin: 0 auto;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+input, textarea {
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 5px;
+width: 100%;
+font-size: 1rem;
+}
+
+textarea {
+resize: vertical;
+min-height: 120px;
+}
+
+footer {
+background: #333;
+color: #fff;
+text-align: center;
+padding: 20px 10%;
+font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+header {
+flex-direction: column;
+}
+nav {
+margin-top: 10px;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+<h1>Pawfect Pets NYC</h1>
+<nav>
+<a href="#services">Services</a>
+<a href="#products">Products</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+<h2>Your Trusted Pet Shop in New York</h2>
+<p>Premium supplies, expert grooming, and love for every paw.</p>
+<button class="btn">Shop Now</button>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612146467270-5c4d6b20d2d8?auto=format&fit=crop&w=800&q=80" alt="Grooming">
+<h3>Pet Grooming</h3>
+<p>Professional grooming for dogs and cats — safe, gentle, and stylish.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80" alt="Pet Boarding">
+<h3>Pet Boarding</h3>
+<p>Comfortable, caring facilities for your pets while you're away.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1598133894009-b26b356a12da?auto=format&fit=crop&w=800&q=80" alt="Vet Checkup">
+<h3>Vet Checkups</h3>
+<p>Certified NYC vets for health exams, vaccinations, and care.</p>
+</div>
+</div>
+</section>
+
+<!-- Products Section -->
+<section id="products">
+<h2>Featured Products</h2>
+<div class="products">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1612831455548-02d3b5a4b10c?auto=format&fit=crop&w=800&q=80" alt="Dog Treats">
+<h3>Organic Dog Treats</h3>
+<p>All-natural, locally sourced treats that dogs love.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80" alt="Cat Toys">
+<h3>Catnip Toys</h3>
+<p>Fun, stimulating toys to keep your cat active and happy.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1601758124091-3c28a498fd31?auto=format&fit=crop&w=800&q=80" alt="Leash">
+<h3>Stylish Leashes</h3>
+<p>Durable and fashionable leashes handmade in Brooklyn.</p>
+</div>
+</div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials">
+<h2>Happy Pet Parents</h2>
+<div class="testimonials">
+<div class="testimonial">
+<p>"The best pet shop in New York! My dog Luna loves their treats!"</p>
+<h4>– Sarah M., Manhattan</h4>
+</div>
+<div class="testimonial">
+<p>"Amazing staff, great service, and quality products. Highly recommend!"</p>
+<h4>– Daniel R., Brooklyn</h4>
+</div>
+<div class="testimonial">
+<p>"They helped us adopt our cat and now we visit every month!"</p>
+<h4>– Emily & Jack, Queens</h4>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name" required />
+<input type="email" placeholder="Your Email" required />
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit" class="btn">Send Message</button>
+</form>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2025 Pawfect Pets NYC | 123 Lexington Ave, New York, NY | (212) 555-PAWS</p>
+</footer>
+
+</body>
+</html>
